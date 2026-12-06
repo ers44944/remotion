@@ -1,0 +1,40 @@
+node_modules/
+/dist/
+/.venv/
+__pycache__/
+.remotion/
+*.tsbuildinfo
+npm-debug.log*
+.DS_Store
+exports/
+
+# Local audio assets
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.aif
+*.aiff
+
+# Local raster images (editable vector source is not ignored)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.bmp
+*.tif
+*.tiff
+*.heic
+
+# Local video footage and renders
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
